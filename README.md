@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good evening, I'm IronWave36 💡
 
-<!--
-**IronWave36/IronWave36** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer. Probably reading docs.
 
-Here are some ideas to get you started:
+Hey! I'm a computer engineering student. Into birdwatching. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**When I'm not coding:** Enjoys chess. Always up for a good book recommendation.
+
+**Quick intro:** Test automation engineer · Swift & iOS.
+
+**Daily drivers:** Python & Flask, C, PHP, Scala, Java
+
+**Right now:** Building a Rust rewrite of something; Exploring self-hosting; Around Da Nang.
+
+That's all for now — have a great day.
